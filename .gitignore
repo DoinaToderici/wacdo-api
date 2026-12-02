@@ -1,0 +1,8 @@
+# Bibliothèques installées par npm : on ne les envoie jamais sur GitHub (npm install les recrée)
+node_modules/
+
+# Secrets (mot de passe de la base...) : JAMAIS sur GitHub
+.env
+
+# Fichiers système du Mac
+.DS_Store
